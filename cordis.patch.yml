@@ -1,0 +1,5 @@
+# 下班倒计时 bundle 的加载配置：单包单插件。
+# 安装后 Host 会按这条 insert 把插件行放进当前 profile。
+- insert:
+    - id: offwork-countdown
+      name: dsh-offwork-countdown
